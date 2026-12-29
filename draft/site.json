@@ -1,12 +1,12 @@
 {
- "version": "746344079b52",
+ "version": "2e3b085e5c7f",
  "packs": [
   {
    "name": "code.bin",
-   "zip": 2024421,
-   "size": 589686,
-   "iv": "/FTIDNu7Jaxayn1c",
-   "hash": "01dfd9284c9b"
+   "zip": 2024574,
+   "size": 589783,
+   "iv": "mWDfIu8ulQbz0AFi",
+   "hash": "524fdcd08f9d"
   },
   {
    "name": "pics.bin",
@@ -27,6 +27,10 @@
  "key": "+U/ANyut0VIBq2uZY4KLqk+dqkr/9jyKoLyBTpKXP5jnF0t9NKFXKKvvZPeDr17V",
  "keyIv": "DXqmgknoru9hLd3R",
  "people": {
+  "592985e69cfe41700c6f3d3b9890cdc7": [
+   "96n9qXlKQ4hmbrna",
+   "RSQ99JwPhIMNeV3Qa9nd5DRhxDwbPEw5U17BLZewjHO8DidzDVQTW7ja0yJ4dOXv"
+  ],
   "d6856d78b3846cf26c131bf68502bea6": [
    "oxq+rKMH3AO5LR8V",
    "qTovZjudy2lenhmAMcaYxcfg6MsrFdd5dYjVa1pxw9jkqI8WEzOGiiqlLwU9To8h"
