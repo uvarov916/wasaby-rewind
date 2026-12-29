@@ -1,0 +1,35 @@
+{
+ "version": "007b74d61ce0",
+ "packs": [
+  {
+   "name": "code.bin",
+   "zip": 1830563,
+   "size": 537090,
+   "iv": "mSJi4jyWrHWCryjQ",
+   "hash": "6b9af92864a9"
+  },
+  {
+   "name": "pics.bin",
+   "size": 2054096,
+   "iv": "RJKG134VA7VmPm8n",
+   "hash": "a0305e81eaab"
+  },
+  {
+   "name": "music.bin",
+   "size": 838744,
+   "iv": "o4y2U3DhL1wMD8q5",
+   "hash": "74312e170828",
+   "later": true
+  }
+ ],
+ "salt": "tTng2iHlxriJ+b0wNQVTJw==",
+ "rounds": 1000000,
+ "key": "+U/ANyut0VIBq2uZY4KLqk+dqkr/9jyKoLyBTpKXP5jnF0t9NKFXKKvvZPeDr17V",
+ "keyIv": "DXqmgknoru9hLd3R",
+ "people": {
+  "d6856d78b3846cf26c131bf68502bea6": [
+   "oxq+rKMH3AO5LR8V",
+   "qTovZjudy2lenhmAMcaYxcfg6MsrFdd5dYjVa1pxw9jkqI8WEzOGiiqlLwU9To8h"
+  ]
+ }
+}
